@@ -5,7 +5,7 @@ WORKDIR /src
 
 # Cache Go module dependencies (Hugo modules)
 COPY go.mod go.sum ./
-RUN hugo mod download
+RUN hugo mod get
 
 # Copy the rest of the site source
 COPY . .
