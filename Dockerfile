@@ -14,7 +14,7 @@ COPY . .
 RUN hugo --minify
 
 # ── Stage 2: serve ────────────────────────────────────────────────────────────
-FROM nginxinc/nginx-unprivileged:1.29-alpine
+FROM nginxinc/nginx-unprivileged:1.31.7-alpine3.24
 
 # Copy built site from the builder stage
 COPY --from=builder --chown=nginx:nginx /src/public /usr/share/nginx/html
