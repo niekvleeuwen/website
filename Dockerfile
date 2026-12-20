@@ -1,5 +1,8 @@
 # ── Stage 1: build ────────────────────────────────────────────────────────────
-FROM hugomods/hugo:exts AS builder
+FROM ghcr.io/gohugoio/hugo:v0.172.4 AS builder
+
+# The image defaults to an unprivileged user, which cannot write to /src
+USER root
 
 WORKDIR /src
 

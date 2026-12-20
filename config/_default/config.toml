@@ -2,7 +2,9 @@
 # Refer to the theme docs for more details about each of these parameters.
 # https://jpanther.github.io/congo/docs/getting-started/
 
-# baseURL = "https://niekvanleeuwen.nl/"
+# Relative URLs, so the site works on any domain. Recent Hugo versions fall
+# back to https://example.org/ when this is unset.
+baseURL = "/"
 defaultContentLanguage = "en"
 
 enableRobotsTXT = true

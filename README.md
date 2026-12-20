@@ -7,7 +7,7 @@ Personal website build with [Hugo](https://gohugo.io/) and [Congo](https://jpant
 ### Requirements
 Install the following requirements:
 
-- Hugo  ([link](https://gohugo.io/installation/))
+- Hugo ([link](https://gohugo.io/installation/))
 - Go ([link](https://golang.org/dl/))
 
 
